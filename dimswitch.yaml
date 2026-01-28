@@ -12,7 +12,7 @@ blueprint:
         when released). It must emit a square signal on press.
       selector:
         entity:
-          domain: binary_sensor
+          domain: switch
     light:
       name: Light
       selector:
